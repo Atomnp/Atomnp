@@ -1,8 +1,4 @@
-I like to think about code, logic, and the strange beauty behind how things work.
-For me, computer science is more than syntax; it’s philosophy written in bits and functions.
-
-I enjoy building systems, breaking patterns, and finding elegance in algorithms.
-Always exploring, from the smallest atom of an idea to the biggest questions of computation.
+I enjoy working on problems where the obvious solution doesn't quite work. Sometimes that means building software, sometimes running experiments, and sometimes spending hours trying to understand why something behaves the way it does. I tend to move between research and engineering, and I enjoy both for different reasons.
 
 I firmly believe Artificial General Intelligence is possible. To those who doubt it: think about how human intelligence came to be. Isn’t it the product of evolution? Nature, through randomness, created something capable of thought, reflection, and consciousness.
 
